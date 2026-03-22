@@ -1,0 +1,341 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: Bubbleboddy Neue;
+    src: url(FONTS/bubbleboddyneue-regular\ trial.ttf) format('truetype');
+    font-weight: normal;
+}
+@font-face {
+    font-family: Bubbleboddy Neue;
+    src: url(FONTS/BubbleboddyNeue-Thin\ Trial.ttf) format('truetype');
+    font-weight: thin;
+}
+@font-face {
+    font-family: Bubbleboddy Neue;
+    src: url(FONTS/BubbleboddyNeue-Light\ Trial.ttf) format('truetype');
+    font-weight: light;
+}
+@font-face {
+    font-family: Nunito;
+    src: url(FONTS/Nunito/Nunito-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+}
+
+.body{
+    background-image: url(RESOURCES/Background_Wallpaper.svg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    margin: 50px;
+}
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-bottom: 0;
+}
+.title h5{
+    font-family: Bubbleboddy Neue, Arial, sans-serif;
+    font-size: 35px;
+    text-align: center;
+    color: #ffc0cb;
+}
+.cat-image{
+    width: 95px;
+    height: auto;
+    
+}
+
+.message{
+    font-family: Bubbleboddy Neue, Arial, sans-serif;
+    font-weight: light;
+    font-size: 20px;
+    text-align: center;
+    color: #fcf5f5;
+    transform: translate(0,1vh);
+    margin: 3%;
+}
+
+.message:hover{
+    color: #ffc0cb;
+    transition: color 0.3s ease;
+    transform: translate(0,1vh) scale(1.1);
+}
+
+/* Date and time styles */
+.clock{
+text-align:center;
+font-family:'Nunito', sans-serif;
+color:#fcf5f5;
+width: auto;
+height: auto;
+margin: 0;
+background-color: rgba(247, 242, 242, 0.219);
+border-radius: 10px;
+padding-left: 20px;
+padding-right: 20px;
+padding-top: 10px;
+padding-bottom: 10px;
+background-attachment: fixed;
+}
+
+#hour{
+font-size:50px;
+font-weight:900;
+}
+.time-row{
+display:flex;
+justify-content:center;
+align-items:flex-end;
+gap:5px;
+}
+#minute{
+font-size:50px;
+font-weight:900;
+}
+
+#second{
+font-size:20px;
+font-weight: 600;
+padding-bottom: 10px;
+}
+
+#date{
+    padding-top: 10px;
+    font-size:20px;
+    font-weight: 600;
+    margin-bottom:10px;
+}
+
+
+/* Password Page Styles */
+.body{
+    background-image: url(RESOURCES/Background_Wallpaper.svg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.password-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    margin: 50px;
+}
+.password-title{
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 0;
+}
+.password-title h5{
+    font-family: Poppins, Arial, sans-serif;
+    font-weight: 800;
+    font-size: 35px;
+    letter-spacing: -1px;
+    text-align: center;
+    color: #ffc0cb;
+    margin-bottom: 20px;
+}
+.star-image{
+    width: 50px;
+    height: auto;
+    margin:0;
+    padding-bottom: 10%;
+}
+
+.lock-container{
+    text-align:center;
+}
+
+.password-display{
+    margin-bottom:10px;
+}
+#access{
+    font-family: Nunito, sans-serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 14px;
+    color: #f5e0ee;
+    margin-bottom: 10px;
+}
+#hint{
+    font-family: Nunito, sans-serif;
+    font-style: bold;
+    font-weight: 700;
+    font-size: 14px;
+    color: #ffc0cb;
+    margin-bottom: 20px;
+}
+
+.circle{
+    width:18px;
+    height:18px;
+    border:2px solid white;
+    border-radius:50%;
+    display:inline-block;
+    margin:5px;
+}
+
+.filled{
+    background:white;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(3,80px);
+    align-items: center;
+    gap:15px;
+    justify-content:center;
+}
+
+.buttons button{
+    background-color: rgba(247, 242, 242, 0.219);
+    font-family: 'Nunito', sans-serif;
+    color: #fffcfc;
+    font-weight: 800;
+    height:80px;
+    width: 80px;
+    font-size:20px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.zero{
+    grid-column: 2;
+}
+#delete{
+    background: transparent;
+    font-family: 'Nunito', sans-serif;
+    color: #ffc0cb;
+    font-weight: 800;
+    font-size:20px;
+}
+.buttons button:hover{
+    background-color: rgba(250, 250, 250, 0.486);
+    color: #ffc0cb;
+    transition: color 0.3s ease;
+    transform: scale(1.1);
+}
+
+/* Home Page Styles */
+.body{
+    background-image: url(RESOURCES/Background_Wallpaper.svg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.home-container{
+    
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0;
+    margin-left: 10%;
+    margin-top: 100px;
+    position: relative;
+}
+
+.home-container h1{
+    position: flex;
+    font-family: Poppins, Arial, sans-serif;
+    font-weight: 1000;
+    font-size: clamp(40px,15vw,100px);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    line-height: 0.8;
+    letter-spacing: -5px;
+    color: #ffc0cb;
+    margin: 0;
+    padding: 0;
+}
+
+.balloon-image{
+    width: clamp(100px,50vw,200px);
+    height: auto;
+    margin-top: 10%;
+}
+
+.heart-image{
+    display: inline-flex;
+    position: absolute;
+    width: clamp(80px,10vw,150px);
+    height: auto;
+    top: 5%;
+    right: 35%;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-left: 10%;
+    position: relative;
+}
+.star-home-image{
+    display: block;
+    height: auto;
+    width: clamp(80px,10vw,150px);
+    margin-top: 2px;
+    margin-right: 7%;
+}
+.cat-home-image{
+    display: inline-flex;
+    position:relative;
+    top: 0;
+    left: 7px;
+    width:25vh;
+    margin: 0;
+    padding: 0;
+}
+.shockRJ {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+
+    width: clamp(120px, 25vw, 300px);
+    height: auto;
+
+    z-index: 10;
+}
+
+/*confetti*/
+.confetti-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.confetti {
+    position: absolute;
+    top: -20px;
+    opacity: 0.9;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(var(--drift), 100vh) rotate(720deg);
+    }
+}
